@@ -26,6 +26,7 @@ news_items:
       - content: >-
           ✨ New preprint: <a href="/downloads/Papers/colehopf.pdf" target="_blank"
           rel="noopener">Cole–Hopf-transformed solvers for viscous HJ PDEs</a> with applications to (and beyond) reachability analysis.
+          <a href="/downloads/Papers/colehopf_si.pdf" target="_blank" rel="noopener">Supporting Information (PDF)</a>.
           ✅ Fourier and finite-difference integration of the transformed PDE.
           ✅ Reference validation on modified
           <a href="https://sector3.imm.uran.ru/HHCP/nice4.pdf" target=_blank>homicidal
@@ -35,6 +36,7 @@ news_items:
         summary: >-
           ✨ New preprint: <a href="/downloads/Papers/colehopf.pdf" target="_blank"
           rel="noopener">Cole–Hopf-transformed solvers for viscous HJ PDEs</a> with applications to (and beyond) reachability analysis.
+          <a href="/downloads/Papers/colehopf_si.pdf" target="_blank" rel="noopener">Supporting Information (PDF)</a>.
           ✅ Fourier and finite-difference integration of the transformed PDE.
           ✅ Reference validation on modified
           <a href="https://sector3.imm.uran.ru/HHCP/nice4.pdf" target=_blank>homicidal

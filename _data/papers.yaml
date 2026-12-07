@@ -4,6 +4,7 @@ publications:
     paperitems:
       - title: 'Cole–Hopf Transformed Solvers for Viscous Hamilton–Jacobi Reachability'
         location: downloads/Papers/colehopf.pdf
+        supporting_information: /downloads/Papers/colehopf_si.pdf
         code: 'https://github.com/robotsorcerer/levelsetpy/tree/main/levelsetpy/cole-hopf'
         authors:
           - <b><a href="https://scriptedonachip.com/">Lekan Molu</a></b>.
