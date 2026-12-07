@@ -4,7 +4,6 @@ publications:
     paperitems:
       - title: 'Cole–Hopf Transformed Solvers for Viscous Hamilton–Jacobi Reachability'
         location: downloads/Papers/colehopf.pdf
-        supporting_information: /downloads/Papers/colehopf_si.pdf
         code: 'https://github.com/robotsorcerer/levelsetpy/tree/main/levelsetpy/cole-hopf'
         authors:
           - <b><a href="https://scriptedonachip.com/">Lekan Molu</a></b>.
@@ -41,6 +40,20 @@ publications:
             range from $5.60\times10^{-4}$ to $3.223\times10^{-3}$. These experiments validate the stated
             deterministic discretizations on finite periodic grids; they do not establish
             dimension-independent complexity or inviscid reachability certificates.
+
+      - title: 'Cole–Hopf Transformed Solvers for Viscous Hamilton–Jacobi Reachability | Supporting Information'
+        location: downloads/Papers/colehopf_si.pdf
+        authors:
+          - <b><a href="https://scriptedonachip.com/">Lekan Molu</a></b>.
+        venue_web: 'https://www.pnas.org/'
+        venue: Proceedings of the National Academy of Sciences (PNAS).
+        paper_status: Submitted
+        year: 2026
+        abstract: >
+          Supporting information accompanying the Cole–Hopf solvers paper, including
+          proofs, conditional convergence analysis, and a residual certificate for the
+          full transformed equation.
+
   - items: 'Royal Society'
     paperitems:
       - title: 'Sampling-based HJ Reachability'

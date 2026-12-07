@@ -57,11 +57,6 @@ permalink: pubs
       <div class="pub-meta-row">
         <span class="pub-year">{{ paper.year }}</span>
         <span class="pub-badge badge-submitted">Under Review</span>
-        {% if paper.supporting_information %}
-          <a href="{{ paper.supporting_information | relative_url }}" target="_blank" rel="noopener" class="pub-badge badge-report">
-            <i class="fa fa-file-pdf-o fa-fw" aria-hidden="true"></i> Supporting Information
-          </a>
-        {% endif %}
         {% if paper.code %}
           <a href="{{ paper.code }}" target="_blank" rel="noopener" class="pub-badge badge-report">
             <i class="fa fa-github fa-fw" aria-hidden="true"></i> Code
