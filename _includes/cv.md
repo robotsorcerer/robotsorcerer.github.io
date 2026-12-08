@@ -24,7 +24,7 @@
   
   <!-- Second Paragraph: Research Portfolio -->
   <p style="position: relative; z-index: 5; padding: 0.75rem 1.75rem 1.5rem 1.75rem; margin: 0; font-size: 0.9rem; line-height: 1.65; color: #ffffff; text-shadow: 0 2px 8px rgba(0,0,0,0.5);">
-    My research portfolio has a consistent <b>throughline</b> grounded in <b>principled frameworks</b> for autonomy: integrating <b>learning-enabled</b> and <b>safety-critical control</b> with <b>systems representation</b> for <b>robust scalable decision-making under uncertainty</b>. A recurring theme in my work is taking a poorly specified physical-system problem, finding its mathematical or algorithmic bottleneck, building a rigorous solution, and collaborating with engineers to establish whether it can operate under real-world constraints. My research arc spans MSR NYC, Amazon Robotics, UPenn, and UTD/UTSW. 
+    My research portfolio has a consistent <b>throughline</b> grounded in <b>principled frameworks</b> for autonomy: integrating <b>learning-enabled</b> and <b>safety-critical control</b> with <b>systems representation</b> for <b>robust scalable decision-making under uncertainty</b>. A recurring theme in my work is taking a poorly specified physical-system problem, finding its mathematical or algorithmic bottleneck, building a rigorous solution, and collaborating with engineers to establish whether it can operate under real-world constraints. My research arc spans MSR NYC, Amazon Robotics, UPenn, and UTD/UTSW. My PhD was advised by <a href="https://profiles.utsouthwestern.edu/profile/150563/steve-jiang.html" target="_blank" rel="noopener" style="color: #FFB84D;">Steve Jiang</a>, an AIMBE and AAPM Fellow and Distinguished Chair in Radiation Oncology at UTSW.
     <!-- A long time ago and prior to my academic career, I was in the manufacturing sector where I managed a team that integrated modern manufacturing processes into Coca-Cola PETs, cans, and bottle production control lines.  -->
   </p>
 </div> 
@@ -109,7 +109,7 @@
     </div>
     <div class="bio-tl-item">
       <span class="bio-tl-year">2014 – 2019</span>
-      <div class="bio-tl-role">PhD Student, <a href="https://ecs.utdallas.edu/~opo140030/" target=_blank>University of Texas at Dallas</a> &amp; Visiting Student, <a href="https://www.utsouthwestern.edu/labs/maia/about/meet-our-team.html" target=_blank>UT Southwestern Medical Center</a>.</div>
+      <div class="bio-tl-role">PhD Student, <a href="https://ecs.utdallas.edu/~opo140030/" target=_blank>University of Texas at Dallas</a> &amp; Visiting Student, <a href="https://www.utsouthwestern.edu/labs/maia/about/meet-our-team.html" target=_blank>UT Southwestern Medical Center</a>. PhD advised by <a href="https://profiles.utsouthwestern.edu/profile/150563/steve-jiang.html" target="_blank" rel="noopener">Steve Jiang</a> (Fellow, American Institute for Medical &amp; Biological Engineering (AIMBE); Fellow, American Association of Physicists in Medicine; and Distinguished Chair in Radiation Oncology) at UTSW.</div>
     </div>
     <div class="bio-tl-item">
       <span class="bio-tl-year">2011 – 2013</span>
@@ -151,7 +151,7 @@
     </div>
     <div class="bio-tl-item">
       <span class="bio-tl-year">2014 – 2019</span>
-      <div class="bio-tl-role">PhD Student, <a href="https://ecs.utdallas.edu/~opo140030/" target=_blank>University of Texas at Dallas</a> &amp; Visiting Student, <a href="https://www.utsouthwestern.edu/labs/maia/about/meet-our-team.html" target=_blank>UT Southwestern Medical Center</a>.</div>
+      <div class="bio-tl-role">PhD Student, <a href="https://ecs.utdallas.edu/~opo140030/" target=_blank>University of Texas at Dallas</a> &amp; Visiting Student, <a href="https://www.utsouthwestern.edu/labs/maia/about/meet-our-team.html" target=_blank>UT Southwestern Medical Center</a>. PhD advised by <a href="https://profiles.utsouthwestern.edu/profile/150563/steve-jiang.html" target="_blank" rel="noopener">Steve Jiang</a> (Fellow, American Institute for Medical &amp; Biological Engineering (AIMBE); Fellow, American Association of Physicists in Medicine; and Distinguished Chair in Radiation Oncology) at UTSW.</div>
     </div>
     <div class="bio-tl-item">
       <span class="bio-tl-year">2011 – 2013</span>
