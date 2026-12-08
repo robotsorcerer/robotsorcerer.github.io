@@ -44,7 +44,7 @@ publications:
   - items: 'Royal Society'
     paperitems:
       - title: 'Sampling-based HJ Reachability'
-        location: downloads/Papers/roysoc.pdf
+        location: downloads/Papers/sample_hj.pdf
         code: 'https://github.com/robotsorcerer/levelsetpy/tree/main/levelsetpy/hjgauss'
         authors:
           - <b><a href="https://scriptedonachip.com/">Lekan Molu</a></b>, Venkatraman Renganathan, and Namhoon Cho.
