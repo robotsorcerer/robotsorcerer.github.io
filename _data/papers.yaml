@@ -634,8 +634,8 @@ publications:
 
   - items: 'ZeroSum!'
     paperitems:
-      - title: 'Robust Zero-Sum Deep Reinforcement Learning'
-        location: 'https://arxiv.org/abs/1710.00491v5'
+      - title: 'Minimax Iterative Dynamic Game: Application to Nonlinear Robot Control Tasks'
+        location: 'https://arxiv.org/abs/1710.00491'
         authors:
           - <b><a href="https://scriptedonachip.com/">Lekan Molu</a></b>,
           - <a href="https://www.uta.edu/academics/faculty/profile?user=nick.gans">Nick Gans</a>, and
@@ -646,10 +646,12 @@ publications:
         paper_status: Technical Report
         thumbnail: /assets/thumbs/zerosum.svg
         abstract: >
-          We develop a deep reinforcement learning algorithm for zero-sum two-player games
-          that is robust to function approximation errors and sparse rewards. The approach
-          uses adversarial training and minimax Q-learning, achieving stronger worst-case
-          guarantees than standard DRL baselines on robotic manipulation and locomotion tasks.
+          Multistage decision policies can control complex, high-dimensional systems, but they
+          degrade under disturbances, model mismatch and uncertainty. We propose a sensitivity
+          analysis that measures the robustness of such policies, test it on a deep neural network
+          policy, and introduce a minimax iterative dynamic game (iDG) that makes the policy robust
+          to adversarial disturbances up to a stated bound. We evaluate it on a mecanum-wheeled
+          robot reaching a goal. arXiv technical report of the IROS 2018 paper.
 
   - items: 'Ident!'
     paperitems:
