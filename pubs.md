@@ -59,7 +59,7 @@ permalink: pubs
         <span class="pub-badge badge-submitted">Under Review</span>
         {% if paper.supporting_information %}
           <a href="{{ paper.supporting_information | relative_url }}" target="_blank" rel="noopener" class="pub-badge badge-report">
-            <i class="fa fa-file-pdf-o fa-fw" aria-hidden="true"></i> Supporting Information
+            <i class="fa fa-file-pdf-o fa-fw" aria-hidden="true"></i> {{ paper.supporting_information_label | default: "Supporting Information" }}
           </a>
         {% endif %}
         {% if paper.code %}

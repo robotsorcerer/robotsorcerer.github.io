@@ -92,7 +92,7 @@ news_items:
           target="_blank" rel="noopener">murmuration cordon formation</a>. The
           <a href="https://github.com/robotsorcerer/levelsetpy/tree/main/levelsetpy/monte_carlo"
           target="_blank" rel="noopener">sampling implementation and validation
-          code</a> are open source.
+          code</a> are open source. <a href="/downloads/Papers/sample_hj_si.pdf" target="_blank" rel="noopener">Electronic Supplementary Material (PDF)</a>.
         summary: >-
           ✨ New preprint: a <a href="/downloads/Papers/sample_hj.pdf" target="_blank" rel="noopener">sampling-based reachability</a> 
           overapproximation algorithm for runtime safety assurance in autonomous systems. Comes with quasilinearization of the nonlinear, 
@@ -105,6 +105,7 @@ news_items:
           <a href="/downloads/Papers/assets/anim/roysoc_double_integrator.gif" target="_blank" rel="noopener">Double-integrator time-to-reach-the-origin problem</a> · 
           And the behavioral evolution of European <a href="/downloads/Papers/assets/anim/roysoc_murmuration_cordon.gif" target="_blank" rel="noopener">cordon formation</a>, <a href="/downloads/Papers/assets/anim/roysoc_murmuration_splitting.gif" target="_blank" rel="noopener">flock splitting</a>, and <a href="/downloads/Papers/assets/anim/roysoc_murmuration_flash.gif" target="_blank" rel="noopener">flash expansion</a>, and <a href="/downloads/Papers/assets/anim/roysoc_murmuration_vacuole.gif" target="_blank" rel="noopener">vacuole nucleation</a> events of European starlings (Sturnus vulgaris) 
           over a shared phase space by studying their collective value function, modeled via topological nearest neighbor rules.
+          <a href="/downloads/Papers/sample_hj_si.pdf" target="_blank" rel="noopener">Electronic Supplementary Material (PDF)</a>.
         highlight: true
         date: Nov 13, 2026
   - items: 'ReachFilterICRA'
