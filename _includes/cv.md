@@ -403,7 +403,7 @@ document.getElementById('talks-toggle').addEventListener('click', function(){
     <div class="mentee-trail">Oregon State PhD · MSR Postdoc '23–'24 → Applied Scientist II, Amazon NYC → Lead Research Scientist, Salesforce.</div>
   </div>
   <div class="mentee-card">
-    <a href="https://scholar.google.com/citations?user=RbczS_gAAAAJ&hl=en&oi=ao" target=blank>Leilei Cui</a>
+    <a href="https://lc-lab25.github.io/robots/" target=blank>Leilei Cui</a>
     <div class="mentee-trail">MSR Intern '22 → NYU Engineering PhD → Postdoctoral Scholar, MIT → Asst. Professor, Univ. of New Mexico</div>
   </div>
   <div class="mentee-card">
