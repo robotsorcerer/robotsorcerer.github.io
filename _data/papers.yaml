@@ -360,7 +360,7 @@ publications:
       - title: 'Robust Policy Optimization in Continuous-time Mixed H2/H-Infinity Stochastic Control'
         location: /downloads/Papers/h2hinf.pdf
         authors:
-          - <a href="https://l-cui.github.io/">Leilei Cui</a> and <b><a href="https://scriptedonachip.com/">Lekan Molu</a>.</b>
+          - <a href="https://lc-lab25.github.io/">Leilei Cui</a> and <b><a href="https://scriptedonachip.com/">Lekan Molu</a>.</b>
         venue_web: https://arxiv.org
         venue: Arxiv
         paper_status: Accepted
